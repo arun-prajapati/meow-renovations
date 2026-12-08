@@ -7,7 +7,7 @@
 
   if (!brandSlug) return;
   // Approved enquiry number; the legacy brand API can still return the previous number.
-  const fallbackContact = { phone: "+6588071780" };
+  const fallbackContact = { phone: "+6587713358" };
 
   const contactAnchors = Array.from(
     document.querySelectorAll('a[href^="tel:"], a[href^="mailto:"], a[href*="wa.me/"]'),

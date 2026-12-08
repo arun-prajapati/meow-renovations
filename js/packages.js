@@ -112,12 +112,6 @@
       .filter(Boolean)
       .filter((value, index, arr) => arr.indexOf(value) === index)
       .join(" / ");
-    const price = firstValue(
-      pkg.final_price,
-      pkg.member_price,
-      pkg.discount_price,
-      pkg.price,
-    );
     const badge = firstValue(
       pkg.badges?.is_top_seller ? "Top Seller" : "",
       pkg.is_trial ? "Trial" : "",
@@ -130,7 +124,8 @@
       title,
       subtitle,
       description: cleanDescription(pkg.description),
-      price: formatPrice(price),
+      // Brand rule: no prices on the site. Cards show the package and a quote request instead.
+      price: "",
       currencySymbol: getCurrencySymbol(pkg.currency),
       features: normalizeFeatures(pkg),
       badge,
@@ -147,7 +142,7 @@
       duration: formatDuration(pkg.duration_minutes),
       cancellationPolicy: formatCancellationPolicy(pkg.cancellation_days),
       termsConditions: cleanDescription(pkg.service?.terms_conditions),
-      memberPrice: normalizeMemberPrice(pkg),
+      memberPrice: "",
       sessions: formatSessions(pkg.total_sessions),
       validity: formatValidity(pkg.validity_days),
     };
@@ -383,7 +378,7 @@
     const ratingHTML = renderStars(pkg.rating);
     const priceHTML = pkg.price
       ? `<span class="text-stone text-sm">${escapeHTML(pkg.currencySymbol)}</span><span class="num text-3xl tracking-tight">${escapeHTML(pkg.price)}</span>`
-      : `<span class="font-display text-2xl">Request Quote</span>`;
+      : `<span class="font-display text-2xl">Get a quote</span>`;
     const preBookHTML = pkg.preBookDate
       ? `<p class="mt-2 text-xs font-medium text-clay">Available for booking from ${escapeHTML(pkg.preBookDate)}</p>`
       : "";
@@ -490,7 +485,7 @@
       : `<span class="text-xs uppercase tracking-[.18em] text-stone">Package</span>`;
     const priceHTML = pkg.price
       ? `<span class="text-stone text-sm">${escapeHTML(pkg.currencySymbol)}</span><span class="num text-4xl tracking-tight">${escapeHTML(pkg.price)}</span>`
-      : `<span class="font-display text-3xl">Request Quote</span>`;
+      : `<span class="font-display text-3xl">Get a quote</span>`;
     const descriptionHTML = pkg.description
       ? `<p class="package-card__description mt-4 text-sm text-stone leading-relaxed">${escapeHTML(pkg.description)}</p>`
       : "";
