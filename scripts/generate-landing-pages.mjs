@@ -154,7 +154,12 @@ const PAGES = [
       "href": "https://wa.me/6587713358?text=Hi%20Meow%20Renovations!%20I%27d%20like%20to%20plan%20a%20project.",
       "label": "Share your floor plan on WhatsApp"
     },
-    "related": [],
+    "related": [
+      {
+        "href": "/blogs/commercial-fit-out-in-singapore-salons-shops-offices-1796699982.html",
+        "label": "Commercial fit-out in Singapore: salons, shops, offices"
+      }
+    ],
     "more": [
       {
         "href": "/limewash-painting-singapore.html",
