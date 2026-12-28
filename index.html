@@ -126,29 +126,7 @@
       href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Manrope:wght@300;400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <script>
-      tailwind.config = {
-        theme: {
-          extend: {
-            colors: {
-              cream: "#F6F1E8",
-              sand: "#EDE3D2",
-              bone: "#FBF8F2",
-              taupe: "#A89684",
-              clay: "#8B7355",
-              ink: "#1F1B16",
-              stone: "#6B6359",
-              softgrey: "#E8E4DC",
-              accent: "#C9A66B",
-            },
-            fontFamily: {
-              display: ["Fraunces", "serif"],
-              sans: ["Manrope", "system-ui", "sans-serif"],
-            },
-          },
-        },
-      };
-    </script>
+    <script src="/js/csp/tailwind-config.js?v=20261228c"></script>
     <style>
       html {
         scroll-behavior: smooth;
@@ -789,14 +767,7 @@
       async
       src="https://www.googletagmanager.com/gtag/js?id=G-4QT0BKB1T8"
     ></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag() {
-        dataLayer.push(arguments);
-      }
-      gtag("js", new Date());
-      gtag("config", "G-4QT0BKB1T8");
-    </script>
+    <script src="/js/csp/ga-d22abf.js?v=20261228c"></script>
     <meta property="og:title" content="Meow Renovations - HDB Painting &amp; Limewash Singapore" />
     <meta property="og:description" content="Meow Renovations does home renovation, painting, limewash and commercial fit-outs in Singapore. Send your floor plan on WhatsApp for a tailored quote." />
     <meta property="og:type" content="website" />
@@ -812,6 +783,7 @@
     <meta name="twitter:image" content="https://meowrenovations.com/images/og-image.jpg" />
     <link rel="canonical" href="https://meowrenovations.com/" />
     <meta property="og:url" content="https://meowrenovations.com/" />
+      <script src="/js/csp/img-fallback.js?v=20261228c"></script>
   </head>
   <body class="grain">
     <!-- ================= NAV ================= -->
@@ -984,11 +956,7 @@
                   alt="Meow Renovations – Premium painting and limewash for Singapore HDB homes"
                   class="w-full h-full object-cover"
                   loading="eager"
-                  onerror="
-                    this.onerror = null;
-                    this.src =
-                      'https://images.unsplash.com/photo-1616627781407-b8a799ce92ef?auto=format&fit=crop&w=1000&q=80';
-                  "
+                  data-fallback="src:https://images.unsplash.com/photo-1616627781407-b8a799ce92ef?auto=format&fit=crop&w=1000&q=80"
                 />
               </div>
               <div
@@ -2328,50 +2296,6 @@
     <script src="js/blogs.js"></script>
     <script src="js/contact.js?v=20261226hp"></script>
     <script src="js/notice-board.js"></script>
-    <script>
-      document.getElementById("yr").textContent = new Date().getFullYear();
-
-      const nav = document.getElementById("nav");
-      const onScroll = () => {
-        if (window.scrollY > 12) {
-          nav.classList.add("bg-bone/85", "backdrop-blur-md");
-        } else {
-          nav.classList.remove("bg-bone/85", "backdrop-blur-md");
-        }
-      };
-      window.addEventListener("scroll", onScroll, { passive: true });
-      onScroll();
-
-      const io = new IntersectionObserver(
-        (entries) => {
-          entries.forEach((e) => {
-            if (e.isIntersecting) {
-              e.target.classList.add("in");
-              io.unobserve(e.target);
-            }
-          });
-        },
-        { threshold: 0.12, rootMargin: "0px 0px -40px 0px" },
-      );
-      document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
-
-      document.querySelectorAll(".ba-wrap").forEach((wrap) => {
-        const range = wrap.querySelector(".ba-range");
-        const after = wrap.querySelector("[data-after]");
-        const handle = wrap.querySelector("[data-handle]");
-        const divider = wrap.querySelector("[data-divider]");
-        const update = (v) => {
-          after.style.clipPath = `inset(0 0 0 ${v}%)`;
-          handle.style.left = v + "%";
-          divider.style.left = v + "%";
-        };
-        range.addEventListener("input", (e) => update(e.target.value));
-        update(range.value);
-      });
-
-      if (window.initBlogSection) window.initBlogSection();
-      if (window.initPricingSection) window.initPricingSection();
-      if (window.initReviewsSection) window.initReviewsSection();
-    </script>
+    <script src="/js/csp/page-e817dd.js?v=20261228c"></script>
   </body>
 </html>

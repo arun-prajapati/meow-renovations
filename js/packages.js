@@ -370,7 +370,7 @@
 
   function renderModalContent(pkg) {
     const imageHTML = pkg.image
-      ? `<div data-modal-image class="-mx-7 -mt-7 md:-mx-9 md:-mt-9 mb-6 h-64 md:h-72 overflow-hidden rounded-t-3xl"><img src="${escapeHTML(pkg.image)}" alt="${escapeHTML(pkg.title)}" class="w-full h-full object-cover" loading="lazy" onerror="this.closest('[data-modal-image]').remove()" /></div>`
+      ? `<div data-modal-image class="-mx-7 -mt-7 md:-mx-9 md:-mt-9 mb-6 h-64 md:h-72 overflow-hidden rounded-t-3xl"><img src="${escapeHTML(pkg.image)}" alt="${escapeHTML(pkg.title)}" class="w-full h-full object-cover" loading="lazy" data-fallback="remove-closest:[data-modal-image]" /></div>`
       : "";
     const subtitleHTML = pkg.subtitle
       ? `<span class="text-xs uppercase tracking-[.18em] text-stone">${escapeHTML(pkg.subtitle)}</span>`

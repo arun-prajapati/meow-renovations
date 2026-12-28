@@ -18,29 +18,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles/blocknote.css" />
-    <script>
-      tailwind.config = {
-        theme: {
-          extend: {
-            colors: {
-              cream: "#F6F1E8",
-              sand: "#EDE3D2",
-              bone: "#FBF8F2",
-              taupe: "#A89684",
-              clay: "#8B7355",
-              ink: "#1F1B16",
-              stone: "#6B6359",
-              softgrey: "#E8E4DC",
-              accent: "#C9A66B",
-            },
-            fontFamily: {
-              display: ["Fraunces", "serif"],
-              sans: ["Manrope", "system-ui", "sans-serif"],
-            },
-          },
-        },
-      };
-    </script>
+    <script src="/js/csp/tailwind-config.js?v=20261228c"></script>
     <style>
       html {
         scroll-behavior: smooth;
@@ -265,12 +243,7 @@
     </style>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-4QT0BKB1T8"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-4QT0BKB1T8');
-    </script>
+    <script src="/js/csp/ga.js?v=20261228c"></script>
     <meta property="og:title" content="Commercial fit-out in Singapore: salons, shops, offices" />
     <meta property="og:description" content="Planning a salon, shop or office fit-out in Singapore? What to prepare, how to brief your contractor and how Meow Renovations scopes a commercial project." />
     <meta property="og:type" content="article" />
@@ -288,6 +261,7 @@
     <meta property="article:modified_time" content="2026-12-08T03:28:09.000Z" />
     <style>#blog-detail-skeleton{display:none}</style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://meowrenovations.com/blogs/commercial-fit-out-in-singapore-salons-shops-offices-1796699982.html#article","headline":"Commercial fit-out in Singapore: salons, shops, offices","description":"Planning a salon, shop or office fit-out in Singapore? What to prepare, how to brief your contractor and how Meow Renovations scopes a commercial project.","image":["https://lemeowapis.meowadvancedintelligence.com/storage/images/blogs/covers/6b17774ee8be5_1796699982.webp"],"datePublished":"2026-12-08T03:19:42.000Z","dateModified":"2026-12-08T03:28:09.000Z","inLanguage":"en-SG","author":{"@type":"Organization","name":"Meow Renovations","url":"https://meowrenovations.com/"},"publisher":{"@type":"Organization","name":"Meow Renovations","logo":{"@type":"ImageObject","url":"https://meowrenovations.com/images/icon-192.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://meowrenovations.com/blogs/commercial-fit-out-in-singapore-salons-shops-offices-1796699982.html"},"url":"https://meowrenovations.com/blogs/commercial-fit-out-in-singapore-salons-shops-offices-1796699982.html"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://meowrenovations.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://meowrenovations.com/blog.html"},{"@type":"ListItem","position":3,"name":"Commercial fit-out in Singapore: salons, shops, offices","item":"https://meowrenovations.com/blogs/commercial-fit-out-in-singapore-salons-shops-offices-1796699982.html"}]}]}</script>
+      <script src="/js/csp/img-fallback.js?v=20261228c"></script>
   </head>
   <body class="grain">
     <!-- ================= NAV ================= -->
@@ -524,29 +498,6 @@
     </a>
     <script src="js/brand-contact.js" data-brand-slug="knoc-knoc"></script>
     <script src="js/blogs.js"></script>
-    <script>
-      document.getElementById("yr").textContent = new Date().getFullYear();
-
-      const nav = document.getElementById("nav");
-      const onScroll = () => {
-        if (window.scrollY > 12) {
-          nav.classList.add(
-            "bg-bone/90",
-            "backdrop-blur",
-            "shadow-[0_1px_0_rgba(31,27,22,.06)]",
-          );
-        } else {
-          nav.classList.remove(
-            "bg-bone/90",
-            "backdrop-blur",
-            "shadow-[0_1px_0_rgba(31,27,22,.06)]",
-          );
-        }
-      };
-      window.addEventListener("scroll", onScroll, { passive: true });
-      onScroll();
-
-      if (window.initBlogDetails) window.initBlogDetails();
-    </script>
+    <script src="/js/csp/page.js?v=20261228c"></script>
   </body>
 </html>

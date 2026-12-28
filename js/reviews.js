@@ -139,7 +139,7 @@
 
   function renderReviewCard(review) {
     const imageHTML = review.imageUrl
-      ? `<img src="${escapeHTML(review.imageUrl)}" alt="${escapeHTML(review.name)} review" class="testi-photo" loading="lazy" onerror="this.remove()">`
+      ? `<img src="${escapeHTML(review.imageUrl)}" alt="${escapeHTML(review.name)} review" class="testi-photo" loading="lazy" data-fallback="remove">`
       : "";
     const metaHTML = review.meta
       ? `<div class="text-xs text-stone">${escapeHTML(review.meta)}</div>`
