@@ -232,7 +232,9 @@
         }
       }
     `;
-    document.head.appendChild(style);
+    const sheet = new CSSStyleSheet();
+    sheet.replaceSync(style.textContent);
+    document.adoptedStyleSheets = [...document.adoptedStyleSheets, sheet];
   }
 
   function getString(value) {

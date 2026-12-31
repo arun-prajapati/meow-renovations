@@ -1,0 +1,62 @@
+
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: "Manrope", sans-serif;
+        background: #fbf8f2;
+        color: #1f1b16;
+        -webkit-font-smoothing: antialiased;
+      }
+      .font-display {
+        font-family: "Fraunces", serif;
+      }
+      .legal-content {
+        color: #3b352e;
+        line-height: 1.8;
+      }
+      .legal-content > * + * {
+        margin-top: 1rem;
+      }
+      .legal-content h1,
+      .legal-content h2,
+      .legal-content h3 {
+        font-family: "Fraunces", serif;
+        color: #1f1b16;
+        font-weight: 600;
+        margin-top: 2rem;
+        margin-bottom: 0.5rem;
+      }
+      .legal-content strong {
+        color: #1f1b16;
+      }
+      .legal-content a {
+        color: #c9a66b;
+        text-decoration: underline;
+      }
+      .legal-content ul,
+      .legal-content ol {
+        padding-left: 1.6rem;
+        margin: 0.6rem 0;
+      }
+      .legal-content li {
+        margin-top: 0.35rem;
+      }
+      .legal-content li > p {
+        display: inline;
+        margin: 0;
+      }
+      .spinner {
+        width: 36px;
+        height: 36px;
+        border: 3px solid #ede3d2;
+        border-top-color: #c9a66b;
+        border-radius: 50%;
+        animation: spin 0.85s linear infinite;
+      }
+      @keyframes spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+    

@@ -22,73 +22,7 @@
       rel="stylesheet"
     />
     <script src="/js/csp/tailwind-config.js?v=20261228c"></script>
-    <style>
-      html {
-        scroll-behavior: smooth;
-      }
-      body {
-        font-family: "Manrope", sans-serif;
-        background: #fbf8f2;
-        color: #1f1b16;
-        -webkit-font-smoothing: antialiased;
-      }
-      .font-display {
-        font-family: "Fraunces", serif;
-      }
-      .legal-content {
-        color: #3b352e;
-        line-height: 1.8;
-      }
-      .legal-content > * + * {
-        margin-top: 1rem;
-      }
-      .legal-content h1,
-      .legal-content h2,
-      .legal-content h3 {
-        font-family: "Fraunces", serif;
-        color: #1f1b16;
-        font-weight: 600;
-        margin-top: 2rem;
-        margin-bottom: 0.5rem;
-      }
-      .legal-content strong {
-        color: #1f1b16;
-      }
-      .legal-content a {
-        color: #c9a66b;
-        text-decoration: underline;
-      }
-      .legal-content hr {
-        border: none;
-        border-top: 1px solid #ede3d2;
-        margin: 1.5rem 0;
-      }
-      .legal-content ul,
-      .legal-content ol {
-        padding-left: 1.6rem;
-        margin: 0.6rem 0;
-      }
-      .legal-content li {
-        margin-top: 0.35rem;
-      }
-      .legal-content li > p {
-        display: inline;
-        margin: 0;
-      }
-      .spinner {
-        width: 36px;
-        height: 36px;
-        border: 3px solid #ede3d2;
-        border-top-color: #c9a66b;
-        border-radius: 50%;
-        animation: spin 0.85s linear infinite;
-      }
-      @keyframes spin {
-        to {
-          transform: rotate(360deg);
-        }
-      }
-    </style>
+    <link rel="stylesheet" href="/css/csp/b-000b1bea.css">
     <meta property="og:title" content="Terms &amp; Conditions – Meow Renovations" />
     <meta property="og:description" content="Read the official Terms & Conditions for Meow Renovations in Singapore." />
     <meta property="og:type" content="website" />
@@ -103,7 +37,8 @@
     <meta name="twitter:description" content="Read the official Terms & Conditions for Meow Renovations in Singapore." />
     <meta name="twitter:image" content="https://meowrenovations.com/images/og-image.jpg" />
       <script src="/js/csp/img-fallback.js?v=20261228c"></script>
-  </head>
+  <link rel="stylesheet" href="/css/csp/inline.css?v=2d1d244e">
+</head>
   <body class="min-h-screen flex flex-col justify-between">
     <!-- NAV -->
     <header
@@ -149,7 +84,7 @@
         <h1 id="legalTitle" class="font-display text-3xl md:text-5xl font-normal text-ink">
           Terms &amp; Conditions
         </h1>
-        <p id="legalMeta" class="text-sm text-stone mt-2" style="display: none;"></p>
+        <p id="legalMeta" class="text-sm text-stone mt-2 s-5790ffba"></p>
       </div>
 
       <div class="bg-bone border border-sand rounded-3xl p-6 md:p-12 shadow-sm">
@@ -158,7 +93,7 @@
           <span>Loading terms &amp; conditions...</span>
         </div>
 
-        <div id="legalError" class="text-center py-16 text-stone text-sm" style="display: none;">
+        <div id="legalError" class="text-center py-16 text-stone text-sm s-5790ffba">
           <p class="mb-4">Unable to load terms &amp; conditions right now.</p>
           <button
             type="button"
@@ -169,11 +104,11 @@
           </button>
         </div>
 
-        <div id="legalEmpty" class="text-center py-16 text-stone text-sm" style="display: none;">
+        <div id="legalEmpty" class="text-center py-16 text-stone text-sm s-5790ffba">
           Terms &amp; Conditions content not configured.
         </div>
 
-        <div id="legalContent" class="legal-content text-sm md:text-base" style="display: none;"></div>
+        <div id="legalContent" class="legal-content text-sm md:text-base s-5790ffba"></div>
 
         <div class="mt-12 pt-6 border-t border-sand flex justify-center gap-4 text-xs text-stone">
           <a href="privacy-policy.html" class="hover:text-accent transition">Privacy Policy</a>
@@ -199,7 +134,7 @@
           </div>
         </div>
       </div>
-    <p style="font-size:0.8rem; padding:1rem; text-align:center">We use enquiry details to respond to your request. Read our <a href="/privacy-policy.html" style="text-decoration:underline">Privacy Policy</a>.</p>
+    <p class="s-d4ec8484">We use enquiry details to respond to your request. Read our <a class="s-36ec7417" href="/privacy-policy.html">Privacy Policy</a>.</p>
     </footer>
 
     <script src="/js/csp/legal-terms.js?v=20261228c"></script>
